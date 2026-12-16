@@ -17,6 +17,13 @@
   "rebaseWhen": "behind-base-branch",
   "packageRules": [
     {
+      "description": "Use Azure Artifacts feeds instead of querying Maven Central directly",
+      "matchDatasources": ["maven"],
+      "registryUrls": [
+        "https://pkgs.dev.azure.com/evolvingsystemsconsulting/_packaging/esc-common-java/maven/v1"
+      ]
+    },
+    {
       "matchCategories": [
         "java"
       ],
